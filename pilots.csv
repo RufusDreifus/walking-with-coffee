@@ -1,0 +1,4 @@
+case,dx_mm,duration_s,start_ml,left_peak_first_0p8s_mm,right_peak_first_0p8s_mm,t_0p02ml_s,t_0p10ml_s,t_0p25ml_s,t_0p50ml_s,max_abs_change_in_fill_pct,peak_u_lu_through_0p8s,peak_u_lu,min_rho_lu,max_rho_lu
+a,2,3,297.84,3.4627451,3.6127451,nan,nan,nan,nan,0.16442385,0.0123801,0.016038069,0.99791032,1.0207339
+b,2,3,297.84,4.6362745,9.5813725,nan,nan,nan,nan,0.22161865,0.020445621,0.028635841,0.99447674,1.020795
+b2,2,3,297.84,13.801961,19.04902,0.74,0.74,0.75,0.76,0.27512859,0.057865363,0.113255,0.94900066,1.0316828
