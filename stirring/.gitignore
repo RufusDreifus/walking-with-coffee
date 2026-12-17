@@ -1,0 +1,8 @@
+/runs/
+/movie/
+/bin/
+/obj/
+/.venv/
+*.so
+__pycache__/
+*.pyc
